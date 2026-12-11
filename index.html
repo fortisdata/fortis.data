@@ -7,9 +7,11 @@
     <meta name="description" content="Fortis.data provides professional data recovery for HDDs, SSDs, NVMe drives, pen drives, and external hard drives. Structured diagnosis, device-specific extraction, and confidential handling.">
     <meta name="keywords" content="data recovery, HDD data recovery, SSD data recovery, NVMe data recovery, pen drive data recovery, external hard drive recovery, deleted data recovery, corrupted drive recovery, Fortis.data">
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="author" content="Fortis.data">
     <meta name="theme-color" content="#FBFBFD">
     <link rel="canonical" href="https://fortisdata.github.io/fortis.data/">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://fortisdata.github.io/fortis.data/sitemap.xml">
 
     <!-- Open Graph & Social Sharing -->
     <meta property="og:type" content="website">
@@ -18,11 +20,14 @@
     <meta property="og:title" content="Fortis.data — Professional Data Recovery">
     <meta property="og:description" content="Professional data recovery for HDDs, SSDs, NVMe drives, pen drives and external storage devices. Structured diagnosis and confidential handling.">
     <meta property="og:site_name" content="Fortis.data">
+    <meta property="og:image" content="https://fortisdata.github.io/fortis.data/media/hero.gif">
+    <meta property="og:image:alt" content="Fortis.data Professional Data Recovery">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Fortis.data — Professional Data Recovery">
     <meta name="twitter:description" content="Professional data recovery for HDDs, SSDs, NVMe drives, pen drives and external storage devices.">
+    <meta name="twitter:image" content="https://fortisdata.github.io/fortis.data/media/hero.gif">
 
-    <!-- Structured Data (JSON-LD): Organization, Services, WebSite & FAQPage for Rich Search Results -->
+    <!-- Schema.org JSON-LD Structured Data -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -32,7 +37,29 @@
           "@id": "https://fortisdata.github.io/fortis.data/#website",
           "url": "https://fortisdata.github.io/fortis.data/",
           "name": "Fortis.data",
+          "inLanguage": "en",
           "description": "Professional data recovery for HDDs, SSDs, NVMe drives, pen drives, and external storage devices."
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://fortisdata.github.io/fortis.data/#webpage",
+          "url": "https://fortisdata.github.io/fortis.data/",
+          "name": "Fortis.data — Professional Data Recovery for HDD, SSD, NVMe & External Drives",
+          "isPartOf": { "@id": "https://fortisdata.github.io/fortis.data/#website" },
+          "about": { "@id": "https://fortisdata.github.io/fortis.data/#organization" },
+          "inLanguage": "en",
+          "dateModified": "2026-12-11",
+          "description": "Fortis.data provides professional data recovery for HDDs, SSDs, NVMe drives, pen drives, and external hard drives. Structured diagnosis, device-specific extraction, and confidential handling."
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://fortisdata.github.io/fortis.data/#breadcrumb",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://fortisdata.github.io/fortis.data/" },
+            { "@type": "ListItem", "position": 2, "name": "Data Recovery Services", "item": "https://fortisdata.github.io/fortis.data/#services" },
+            { "@type": "ListItem", "position": 3, "name": "Recovery Process", "item": "https://fortisdata.github.io/fortis.data/#process" },
+            { "@type": "ListItem", "position": 4, "name": "FAQs", "item": "https://fortisdata.github.io/fortis.data/#faq" }
+          ]
         },
         {
           "@type": "Organization",
@@ -121,6 +148,7 @@
 
     <!-- Apple-Calibrated Brand Favicon -->
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231D1D1F'/%3E%3Ctext x='15' y='45' font-family='-apple-system,BlinkMacSystemFont,Inter,sans-serif' font-weight='700' font-size='34' fill='%23FFFFFF'%3EF%3C/text%3E%3Ccircle cx='39.5' cy='41' r='4' fill='%23FF3B30'/%3E%3Crect x='46.5' y='37' width='7.5' height='8' rx='2.5' fill='%2334C759'/%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231D1D1F'/%3E%3Ctext x='15' y='45' font-family='-apple-system,BlinkMacSystemFont,Inter,sans-serif' font-weight='700' font-size='34' fill='%23FFFFFF'%3EF%3C/text%3E%3Ccircle cx='39.5' cy='41' r='4' fill='%23FF3B30'/%3E%3Crect x='46.5' y='37' width='7.5' height='8' rx='2.5' fill='%2334C759'/%3E%3C/svg%3E">
 
     <!-- Clean Apple-Grade Sans + Technical Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -291,13 +319,74 @@
             animation: spinClockwise 14s linear infinite;
         }
 
-        /* Subtle Ambient Float for Stage & Badges */
-        @keyframes gentleFloat {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-6px); }
+        /* Active Desktop Nav Scroll-Spy Indicator */
+        .nav-link {
+            position: relative;
+            padding: 4px 0;
+            transition: color 0.2s ease;
         }
-        .float-gentle {
-            animation: gentleFloat 6s ease-in-out infinite;
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            right: 0;
+            bottom: -2px;
+            height: 2px;
+            border-radius: 9999px;
+            background-color: #248A3D;
+            transform: scaleX(0);
+            transform-origin: center;
+            transition: transform 0.25s var(--apple-ease);
+        }
+        .nav-link.is-current {
+            color: #1D1D1F;
+            font-weight: 600;
+        }
+        .nav-link.is-current::after {
+            transform: scaleX(1);
+        }
+
+        /* Prevent Stuck Dark Hover States on Touch Devices */
+        .symptom-btn {
+            transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+        }
+        .symptom-btn:active {
+            transform: scale(0.99);
+        }
+        @media (hover: hover) and (pointer: fine) {
+            .symptom-btn:hover {
+                background-color: #1D1D1F;
+                color: #FFFFFF;
+            }
+            .symptom-btn:hover .symptom-badge {
+                background-color: rgba(255, 255, 255, 0.12);
+                color: #34C759;
+            }
+            .symptom-btn:hover .symptom-sub {
+                color: rgba(255, 255, 255, 0.68);
+            }
+            .symptom-btn:hover .symptom-arrow {
+                color: #34C759;
+                transform: translateX(3px);
+            }
+        }
+
+        /* Auto-Hide Mobile Sticky Dock When Form Is In View */
+        #mobileStickyBar {
+            transition: transform 0.3s var(--apple-ease), opacity 0.25s ease;
+        }
+        #mobileStickyBar.is-hidden-dock {
+            transform: translateY(100%);
+            opacity: 0;
+            pointer-events: none;
+        }
+        #whatsappBtn {
+            transition: bottom 0.3s var(--apple-ease), transform 0.2s ease, background-color 0.2s ease;
+        }
+        @media (max-width: 1023px) {
+            #whatsappBtn.is-dock-hidden {
+                bottom: 20px;
+            }
         }
 
         /* Chain-Reaction Traveling Signal Dots (Horizontal & Vertical) */
@@ -355,15 +444,6 @@
         }
         .step-badge, .step-pulse-dot {
             transition: all 0.35s var(--apple-ease);
-        }
-
-        /* Kinetic Fallback Data-Sector Reconstruction Matrix (Replaces Static Black Circle) */
-        @keyframes blockRestore {
-            0%, 100% { background-color: rgba(29, 29, 31, 0.06); border-color: rgba(29, 29, 31, 0.08); transform: scale(1); }
-            45%, 65% { background-color: rgba(52, 199, 89, 0.22); border-color: rgba(36, 138, 61, 0.45); transform: scale(1.06); }
-        }
-        .matrix-cell {
-            animation: blockRestore 3.4s ease-in-out infinite;
         }
 
         /* Interactive Hero Recovery Studio Animations (Apple Keynote Precision) */
@@ -425,10 +505,23 @@
         .verify-row-live {
             animation: rowHighlight 3.6s ease-in-out infinite;
         }
-        .arch-tab.is-selected {
-            background-color: #1D1D1F;
-            color: #FFFFFF;
-            box-shadow: 0 4px 12px rgba(29, 29, 31, 0.16);
+        /* Strict Selected-Tab Contrast Protection (Prevents Black-on-Black Text Hide) */
+        .arch-tab {
+            transition: background-color 0.22s ease, color 0.22s ease, box-shadow 0.22s ease;
+        }
+        .arch-tab.is-selected,
+        .arch-tab.is-selected:hover,
+        .arch-tab.is-selected:focus-visible {
+            background-color: #1D1D1F !important;
+            color: #FFFFFF !important;
+            box-shadow: 0 4px 12px rgba(29, 29, 31, 0.20);
+        }
+        .arch-swap {
+            transition: opacity 0.22s ease, transform 0.22s var(--apple-ease);
+        }
+        .arch-swap.is-swapping {
+            opacity: 0.35;
+            transform: scale(0.985);
         }
 
         /* Service Icon Micro-Rotation & Card Glass Sheen */
@@ -467,10 +560,8 @@
             .orbit-cw,
             .orbit-ccw,
             .icon-spin-slow,
-            .float-gentle,
             .chain-dot-h,
             .chain-dot-v,
-            .matrix-cell,
             .platter-spin,
             .actuator-arm,
             .chip-pulse,
@@ -543,6 +634,11 @@
 </head>
 <body class="bg-apple-bg text-apple-ink antialiased selection:bg-apple-greenBright/25 selection:text-apple-ink flex flex-col min-h-screen">
 
+    <!-- Keyboard Accessibility Skip Link -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2 focus:rounded-full focus:bg-apple-ink focus:text-white focus:text-xs focus:font-semibold focus:shadow-lg">
+        Skip to main content
+    </a>
+
     <!-- TOP KINETIC SCROLL PROGRESS BAR -->
     <div id="scrollProgress" class="fixed top-0 left-0 right-0 h-[2.5px] bg-gradient-to-r from-apple-green via-apple-greenBright to-apple-green z-50 pointer-events-none" aria-hidden="true"></div>
 
@@ -558,10 +654,10 @@
 
             <!-- Clean Desktop Navigation -->
             <nav class="hidden lg:flex items-center gap-9 text-[13.5px] font-medium text-apple-secondary" aria-label="Primary Navigation">
-                <a href="#services" class="hover:text-apple-ink transition-colors">Services</a>
-                <a href="#process" class="hover:text-apple-ink transition-colors">Recovery Process</a>
-                <a href="#why-us" class="hover:text-apple-ink transition-colors">Why Fortis.data</a>
-                <a href="#faq" class="hover:text-apple-ink transition-colors">FAQs</a>
+                <a href="#services" data-nav-target="services" class="nav-link hover:text-apple-ink">Services</a>
+                <a href="#process" data-nav-target="process" class="nav-link hover:text-apple-ink">Recovery Process</a>
+                <a href="#why-us" data-nav-target="why-us" class="nav-link hover:text-apple-ink">Why Fortis.data</a>
+                <a href="#faq" data-nav-target="faq" class="nav-link hover:text-apple-ink">FAQs</a>
             </nav>
 
             <!-- Mobile Hamburger Button -->
@@ -598,7 +694,7 @@
                     <div><a href="tel:8009262472" class="font-medium text-apple-ink">8009262472</a></div>
                 </div>
                 <a href="#assessment" class="mobile-link block w-full py-3.5 rounded-full bg-apple-green text-white text-center font-semibold text-[15px] shadow-pill">
-                    Get a Recovery Assessment
+                    Contact Recovery HelpDesk
                 </a>
             </div>
         </nav>
@@ -607,7 +703,7 @@
     <!-- =========================================================
          MAIN CONTENT
          ========================================================= -->
-    <main class="flex-grow">
+    <main id="main-content" class="flex-grow">
 
         <!-- 1. KEYNOTE HERO SECTION + INTERACTIVE SAFARI SHOWCASE -->
         <section class="relative pt-24 pb-16 lg:pt-32 lg:pb-24 apple-hero-aura overflow-hidden border-b border-apple-line">
@@ -641,7 +737,7 @@
                     <!-- Desktop Hero CTAs (Hidden on Mobile per requirement; Mobile uses Sticky Bottom CTA) -->
                     <div class="hidden lg:flex items-center justify-center gap-4 mt-8">
                         <a href="#assessment" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-apple-green text-white font-semibold text-[15px] hover:bg-[#1E7533] hover:-translate-y-0.5 shadow-pill transition-all duration-200">
-                            Get a Recovery Assessment
+                            Contact Recovery HelpDesk
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                         </a>
                         <a href="#services" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full bg-white/90 text-apple-ink font-semibold text-[15px] border border-black/10 hover:bg-apple-ink hover:text-white hover:-translate-y-0.5 shadow-apple-sm transition-all duration-200">
@@ -652,22 +748,22 @@
 
                 <!-- Sculpted Safari-Inspired Showcase Window — Interactive 3-Stage Data Recovery Architecture -->
                 <div id="safariHeroStage" class="safari-stage max-w-[1040px] mx-auto reveal delay-1">
-                    <div class="rounded-[24px] sm:rounded-[30px] bg-white/90 backdrop-blur-xl p-2.5 sm:p-3.5 shadow-safari-window border border-white">
+                    <div class="rounded-[24px] sm:rounded-[30px] bg-white/95 backdrop-blur-xl p-2.5 sm:p-3.5 shadow-safari-window border border-black/[0.06]">
                         <!-- Authentic macOS / Safari Toolbar Chrome + Interactive Device Switcher -->
-                        <div class="flex flex-wrap items-center justify-between gap-3 px-3 sm:px-4 pt-1 pb-3 border-b border-apple-line">
-                            <div class="flex items-center gap-2" aria-hidden="true">
+                        <div class="flex flex-wrap items-center justify-center sm:justify-between gap-3 px-2.5 sm:px-4 pt-1 pb-3 border-b border-apple-line">
+                            <div class="hidden sm:flex items-center gap-2" aria-hidden="true">
                                 <span class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#FF5F57] border border-black/10"></span>
                                 <span class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#FEBC2E] border border-black/10"></span>
                                 <span class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-[#28C840] border border-black/10"></span>
                             </div>
 
-                            <!-- Interactive Device Architecture Tabs -->
-                            <div class="flex flex-wrap items-center justify-center gap-1 p-1 rounded-full bg-apple-gray border border-black/[0.04]" role="tablist" aria-label="Select storage architecture preview">
-                                <button type="button" role="tab" aria-selected="true" data-arch="hdd" class="arch-tab is-selected px-3 py-1 rounded-full text-[11px] sm:text-[12px] font-semibold text-apple-secondary hover:text-apple-ink transition-all">HDD</button>
-                                <button type="button" role="tab" aria-selected="false" data-arch="ssd" class="arch-tab px-3 py-1 rounded-full text-[11px] sm:text-[12px] font-semibold text-apple-secondary hover:text-apple-ink transition-all">SSD</button>
-                                <button type="button" role="tab" aria-selected="false" data-arch="nvme" class="arch-tab px-3 py-1 rounded-full text-[11px] sm:text-[12px] font-semibold text-apple-secondary hover:text-apple-ink transition-all">NVMe</button>
-                                <button type="button" role="tab" aria-selected="false" data-arch="usb" class="arch-tab px-3 py-1 rounded-full text-[11px] sm:text-[12px] font-semibold text-apple-secondary hover:text-apple-ink transition-all">Pen Drive</button>
-                                <button type="button" role="tab" aria-selected="false" data-arch="external" class="arch-tab px-3 py-1 rounded-full text-[11px] sm:text-[12px] font-semibold text-apple-secondary hover:text-apple-ink transition-all">External</button>
+                            <!-- Interactive Device Architecture Tabs (Crisp Rounded Shape on Small Mobile & Full Pill on Desktop) -->
+                            <div id="archTabList" class="flex flex-wrap sm:flex-nowrap items-center justify-center gap-1 p-1 rounded-2xl sm:rounded-full bg-apple-gray border border-black/[0.05]" role="tablist" aria-label="Select storage architecture preview">
+                                <button type="button" role="tab" aria-selected="true" data-arch="hdd" class="arch-tab is-selected px-3.5 py-1.5 rounded-full text-[11.5px] sm:text-[12px] font-semibold bg-apple-ink text-white">HDD</button>
+                                <button type="button" role="tab" aria-selected="false" data-arch="ssd" class="arch-tab px-3.5 py-1.5 rounded-full text-[11.5px] sm:text-[12px] font-semibold text-apple-secondary hover:text-apple-ink hover:bg-white/70">SSD</button>
+                                <button type="button" role="tab" aria-selected="false" data-arch="nvme" class="arch-tab px-3.5 py-1.5 rounded-full text-[11.5px] sm:text-[12px] font-semibold text-apple-secondary hover:text-apple-ink hover:bg-white/70">NVMe</button>
+                                <button type="button" role="tab" aria-selected="false" data-arch="usb" class="arch-tab px-3.5 py-1.5 rounded-full text-[11.5px] sm:text-[12px] font-semibold text-apple-secondary hover:text-apple-ink hover:bg-white/70">Pen Drive</button>
+                                <button type="button" role="tab" aria-selected="false" data-arch="external" class="arch-tab px-3.5 py-1.5 rounded-full text-[11.5px] sm:text-[12px] font-semibold text-apple-secondary hover:text-apple-ink hover:bg-white/70">External</button>
                             </div>
 
                             <div class="hidden md:flex items-center gap-1.5 font-mono text-[10px] font-semibold text-apple-green uppercase tracking-wider">
@@ -681,7 +777,7 @@
                             <div class="grid grid-cols-1 lg:grid-cols-[1fr_52px_1.08fr_52px_1fr] items-stretch gap-3 lg:gap-0">
 
                                 <!-- STAGE 01: DAMAGED SOURCE MEDIA (Dynamic Hardware SVG) -->
-                                <div class="bg-white rounded-2xl p-5 border border-black/[0.07] shadow-apple-sm flex flex-col justify-between">
+                                <div id="archStage1Card" class="arch-swap bg-white rounded-2xl p-5 border border-black/[0.07] shadow-apple-sm flex flex-col justify-between">
                                     <div class="flex items-center justify-between gap-2 mb-4">
                                         <span class="font-mono text-[10px] font-semibold uppercase tracking-wider text-apple-tertiary">01 · Affected Media</span>
                                         <span id="archMediaTag" class="px-2.5 py-0.5 rounded-full bg-apple-redSoft text-apple-red font-mono text-[10px] font-semibold">Bad Sectors</span>
@@ -939,7 +1035,7 @@
         </section>
 
         <!-- 3. APPLE BENTO GRID — "RECOVERY FOR THE STORAGE YOU RELY ON." (5 SERVICES, ZERO "LEARN MORE") -->
-        <section id="services" class="py-16 lg:py-24 bg-apple-gray">
+        <section id="services" class="scroll-mt-16 lg:scroll-mt-20 py-16 lg:py-24 bg-apple-gray">
             <div class="max-w-[1140px] mx-auto px-5 sm:px-6">
                 <div class="max-w-2xl mb-12 reveal">
                     <p class="text-[13px] font-semibold text-apple-green tracking-[-0.01em] mb-2">Specialized Recovery</p>
@@ -955,7 +1051,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-6 gap-5">
 
                     <!-- 01 HDD -->
-                    <article class="md:col-span-3 lg:col-span-2 group bg-white rounded-[26px] p-7 sm:p-8 shadow-apple-card hover:shadow-apple-hover hover:-translate-y-1.5 transition-all duration-300 flex flex-col reveal">
+                    <article class="md:col-span-3 lg:col-span-2 group bg-white border border-black/[0.05] rounded-[26px] p-7 sm:p-8 shadow-apple-card hover:shadow-apple-hover hover:border-apple-green/25 hover:-translate-y-1.5 transition-all duration-300 flex flex-col reveal">
                         <div class="service-icon-box w-12 h-12 rounded-2xl bg-apple-gray flex items-center justify-center text-apple-ink mb-6 group-hover:bg-apple-greenMint group-hover:text-apple-green transition-colors">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M4 7v10c0 2 1.5 3 3.5 3h9c2 0 3.5-1 3.5-3V7c0-2-1.5-3-3.5-3h-9C5.5 4 4 5 4 7zm8 8h.01M7 15h.01"></path></svg>
                         </div>
@@ -972,14 +1068,14 @@
                         </ul>
                         <div class="mt-6 pt-4">
                             <a href="#assessment" data-device-select="HDD" class="device-trigger inline-flex items-center gap-1 text-[14px] font-semibold text-apple-green hover:underline">
-                                Request HDD Assessment
+                                Start HDD Recovery
                                 <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                             </a>
                         </div>
                     </article>
 
                     <!-- 02 SSD -->
-                    <article class="md:col-span-3 lg:col-span-2 group bg-white rounded-[26px] p-7 sm:p-8 shadow-apple-card hover:shadow-apple-hover hover:-translate-y-1.5 transition-all duration-300 flex flex-col reveal delay-1">
+                    <article class="md:col-span-3 lg:col-span-2 group bg-white border border-black/[0.05] rounded-[26px] p-7 sm:p-8 shadow-apple-card hover:shadow-apple-hover hover:border-apple-green/25 hover:-translate-y-1.5 transition-all duration-300 flex flex-col reveal delay-1">
                         <div class="service-icon-box w-12 h-12 rounded-2xl bg-apple-gray flex items-center justify-center text-apple-ink mb-6 group-hover:bg-apple-greenMint group-hover:text-apple-green transition-colors">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M4 6a2 2 0 012-2h12a2 2 0 012 2v12a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm4 4h8m-8 4h5"></path></svg>
                         </div>
@@ -996,14 +1092,14 @@
                         </ul>
                         <div class="mt-6 pt-4">
                             <a href="#assessment" data-device-select="SSD" class="device-trigger inline-flex items-center gap-1 text-[14px] font-semibold text-apple-green hover:underline">
-                                Request SSD Assessment
+                                Start SSD Recovery
                                 <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                             </a>
                         </div>
                     </article>
 
                     <!-- 03 NVMe -->
-                    <article class="md:col-span-6 lg:col-span-2 group bg-white rounded-[26px] p-7 sm:p-8 shadow-apple-card hover:shadow-apple-hover hover:-translate-y-1.5 transition-all duration-300 flex flex-col reveal delay-2">
+                    <article class="md:col-span-6 lg:col-span-2 group bg-white border border-black/[0.05] rounded-[26px] p-7 sm:p-8 shadow-apple-card hover:shadow-apple-hover hover:border-apple-green/25 hover:-translate-y-1.5 transition-all duration-300 flex flex-col reveal delay-2">
                         <div class="service-icon-box w-12 h-12 rounded-2xl bg-apple-gray flex items-center justify-center text-apple-ink mb-6 group-hover:bg-apple-greenMint group-hover:text-apple-green transition-colors">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z"></path></svg>
                         </div>
@@ -1020,14 +1116,14 @@
                         </ul>
                         <div class="mt-6 pt-4">
                             <a href="#assessment" data-device-select="NVMe" class="device-trigger inline-flex items-center gap-1 text-[14px] font-semibold text-apple-green hover:underline">
-                                Request NVMe Assessment
+                                Start NVMe Recovery
                                 <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                             </a>
                         </div>
                     </article>
 
                     <!-- 04 Pen Drive (Spacious Half-Width Bento Tile on Desktop) -->
-                    <article class="md:col-span-3 group bg-white rounded-[26px] p-7 sm:p-8 shadow-apple-card hover:shadow-apple-hover hover:-translate-y-1.5 transition-all duration-300 flex flex-col reveal">
+                    <article class="md:col-span-3 group bg-white border border-black/[0.05] rounded-[26px] p-7 sm:p-8 shadow-apple-card hover:shadow-apple-hover hover:border-apple-green/25 hover:-translate-y-1.5 transition-all duration-300 flex flex-col reveal">
                         <div class="flex items-start justify-between gap-4 mb-5">
                             <div class="service-icon-box w-12 h-12 rounded-2xl bg-apple-gray flex items-center justify-center text-apple-ink group-hover:bg-apple-greenMint group-hover:text-apple-green transition-colors">
                                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M12 3v12m0 0l-3-3m3 3l3-3M6 17h12v3a1 1 0 01-1 1H7a1 1 0 01-1-1v-3z"></path></svg>
@@ -1046,14 +1142,14 @@
                         </ul>
                         <div class="mt-6 pt-4">
                             <a href="#assessment" data-device-select="Pen Drive" class="device-trigger inline-flex items-center gap-1 text-[14px] font-semibold text-apple-green hover:underline">
-                                Request Pen Drive Assessment
+                                Start Pen Drive Recovery
                                 <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                             </a>
                         </div>
                     </article>
 
                     <!-- 05 External Drive (Spacious Half-Width Bento Tile on Desktop) -->
-                    <article class="md:col-span-3 group bg-white rounded-[26px] p-7 sm:p-8 shadow-apple-card hover:shadow-apple-hover hover:-translate-y-1.5 transition-all duration-300 flex flex-col reveal delay-1">
+                    <article class="md:col-span-3 group bg-white border border-black/[0.05] rounded-[26px] p-7 sm:p-8 shadow-apple-card hover:shadow-apple-hover hover:border-apple-green/25 hover:-translate-y-1.5 transition-all duration-300 flex flex-col reveal delay-1">
                         <div class="flex items-start justify-between gap-4 mb-5">
                             <div class="service-icon-box w-12 h-12 rounded-2xl bg-apple-gray flex items-center justify-center text-apple-ink group-hover:bg-apple-greenMint group-hover:text-apple-green transition-colors">
                                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2"></path></svg>
@@ -1072,7 +1168,7 @@
                         </ul>
                         <div class="mt-6 pt-4">
                             <a href="#assessment" data-device-select="External Drive" class="device-trigger inline-flex items-center gap-1 text-[14px] font-semibold text-apple-green hover:underline">
-                                Request External Drive Assessment
+                                Start External Drive Recovery
                                 <svg class="w-4 h-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                             </a>
                         </div>
@@ -1083,7 +1179,7 @@
         </section>
 
         <!-- 4. MACOS-STYLE INTERACTIVE DIAGNOSTICS — "WHAT'S WRONG WITH YOUR DRIVE?" (10 SYMPTOMS) -->
-        <section class="py-16 lg:py-24 bg-white border-t border-apple-line">
+        <section id="symptoms" class="scroll-mt-16 lg:scroll-mt-20 py-16 lg:py-24 bg-white border-t border-apple-line">
             <div class="max-w-[1140px] mx-auto px-5 sm:px-6">
                 <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-11 reveal">
                     <div class="max-w-2xl">
@@ -1093,127 +1189,127 @@
                         </h2>
                     </div>
                     <p class="text-[15px] text-apple-secondary max-w-md">
-                        Tap a symptom to pre-fill your assessment enquiry. Recovery feasibility depends on the condition and failure type.
+                        Tap a symptom to pre-fill your recovery enquiry. Recovery feasibility depends on the condition and failure type.
                     </p>
                 </div>
 
-                <!-- 10 Clean Apple Settings-Style Interactive Rows -->
+                <!-- 10 Clean Apple Settings-Style Interactive Rows (Auto-Selects Device Type Where Applicable) -->
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-3 reveal">
-                    <button type="button" data-symptom="Drive Not Detected" class="symptom-btn text-left group flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80 hover:bg-apple-ink hover:text-white transition-all duration-200">
+                    <button type="button" data-symptom="Drive Not Detected" class="symptom-btn text-left flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80">
                         <div class="flex items-center gap-4">
-                            <span class="w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm group-hover:bg-white/10 group-hover:text-apple-greenBright transition-colors shrink-0">01</span>
+                            <span class="symptom-badge w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm transition-colors shrink-0">01</span>
                             <div>
                                 <div class="text-[15px] font-semibold tracking-[-0.01em]">Drive Not Detected</div>
-                                <div class="text-[12px] text-apple-secondary group-hover:text-white/65 transition-colors">All Storage Devices · Unrecognized in OS/BIOS</div>
+                                <div class="symptom-sub text-[12px] text-apple-secondary transition-colors">All Storage Devices · Unrecognized in OS/BIOS</div>
                             </div>
                         </div>
-                        <svg class="w-4 h-4 text-apple-tertiary group-hover:text-apple-greenBright group-hover:translate-x-0.5 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        <svg class="symptom-arrow w-4 h-4 text-apple-tertiary transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                     </button>
 
-                    <button type="button" data-symptom="Clicking or Unusual Sounds" class="symptom-btn text-left group flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80 hover:bg-apple-ink hover:text-white transition-all duration-200">
+                    <button type="button" data-symptom="Clicking or Unusual Sounds" data-device="HDD" class="symptom-btn text-left flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80">
                         <div class="flex items-center gap-4">
-                            <span class="w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm group-hover:bg-white/10 group-hover:text-apple-greenBright transition-colors shrink-0">02</span>
+                            <span class="symptom-badge w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm transition-colors shrink-0">02</span>
                             <div>
                                 <div class="text-[15px] font-semibold tracking-[-0.01em]">Clicking or Unusual Sounds</div>
-                                <div class="text-[12px] text-apple-secondary group-hover:text-white/65 transition-colors">HDD · External Drive · Disconnect Immediately</div>
+                                <div class="symptom-sub text-[12px] text-apple-secondary transition-colors">HDD · External Drive · Disconnect Immediately</div>
                             </div>
                         </div>
-                        <svg class="w-4 h-4 text-apple-tertiary group-hover:text-apple-greenBright group-hover:translate-x-0.5 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        <svg class="symptom-arrow w-4 h-4 text-apple-tertiary transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                     </button>
 
-                    <button type="button" data-symptom="Files Missing" class="symptom-btn text-left group flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80 hover:bg-apple-ink hover:text-white transition-all duration-200">
+                    <button type="button" data-symptom="Files Missing" class="symptom-btn text-left flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80">
                         <div class="flex items-center gap-4">
-                            <span class="w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm group-hover:bg-white/10 group-hover:text-apple-greenBright transition-colors shrink-0">03</span>
+                            <span class="symptom-badge w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm transition-colors shrink-0">03</span>
                             <div>
                                 <div class="text-[15px] font-semibold tracking-[-0.01em]">Files Missing</div>
-                                <div class="text-[12px] text-apple-secondary group-hover:text-white/65 transition-colors">All Storage Devices · Deleted or Vanished Folders</div>
+                                <div class="symptom-sub text-[12px] text-apple-secondary transition-colors">All Storage Devices · Deleted or Vanished Folders</div>
                             </div>
                         </div>
-                        <svg class="w-4 h-4 text-apple-tertiary group-hover:text-apple-greenBright group-hover:translate-x-0.5 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        <svg class="symptom-arrow w-4 h-4 text-apple-tertiary transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                     </button>
 
-                    <button type="button" data-symptom="Drive Asking to Be Formatted" class="symptom-btn text-left group flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80 hover:bg-apple-ink hover:text-white transition-all duration-200">
+                    <button type="button" data-symptom="Drive Asking to Be Formatted" class="symptom-btn text-left flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80">
                         <div class="flex items-center gap-4">
-                            <span class="w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm group-hover:bg-white/10 group-hover:text-apple-greenBright transition-colors shrink-0">04</span>
+                            <span class="symptom-badge w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm transition-colors shrink-0">04</span>
                             <div>
                                 <div class="text-[15px] font-semibold tracking-[-0.01em]">Drive Asking to Be Formatted</div>
-                                <div class="text-[12px] text-apple-secondary group-hover:text-white/65 transition-colors">External · Pen Drive · RAW File System Prompt</div>
+                                <div class="symptom-sub text-[12px] text-apple-secondary transition-colors">External · Pen Drive · RAW File System Prompt</div>
                             </div>
                         </div>
-                        <svg class="w-4 h-4 text-apple-tertiary group-hover:text-apple-greenBright group-hover:translate-x-0.5 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        <svg class="symptom-arrow w-4 h-4 text-apple-tertiary transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                     </button>
 
-                    <button type="button" data-symptom="Partition Disappeared" class="symptom-btn text-left group flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80 hover:bg-apple-ink hover:text-white transition-all duration-200">
+                    <button type="button" data-symptom="Partition Disappeared" class="symptom-btn text-left flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80">
                         <div class="flex items-center gap-4">
-                            <span class="w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm group-hover:bg-white/10 group-hover:text-apple-greenBright transition-colors shrink-0">05</span>
+                            <span class="symptom-badge w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm transition-colors shrink-0">05</span>
                             <div>
                                 <div class="text-[15px] font-semibold tracking-[-0.01em]">Partition Disappeared</div>
-                                <div class="text-[12px] text-apple-secondary group-hover:text-white/65 transition-colors">HDD · SSD · External · Unallocated Volume</div>
+                                <div class="symptom-sub text-[12px] text-apple-secondary transition-colors">HDD · SSD · External · Unallocated Volume</div>
                             </div>
                         </div>
-                        <svg class="w-4 h-4 text-apple-tertiary group-hover:text-apple-greenBright group-hover:translate-x-0.5 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        <svg class="symptom-arrow w-4 h-4 text-apple-tertiary transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                     </button>
 
-                    <button type="button" data-symptom="Files Are Corrupted" class="symptom-btn text-left group flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80 hover:bg-apple-ink hover:text-white transition-all duration-200">
+                    <button type="button" data-symptom="Files Are Corrupted" class="symptom-btn text-left flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80">
                         <div class="flex items-center gap-4">
-                            <span class="w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm group-hover:bg-white/10 group-hover:text-apple-greenBright transition-colors shrink-0">06</span>
+                            <span class="symptom-badge w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm transition-colors shrink-0">06</span>
                             <div>
                                 <div class="text-[15px] font-semibold tracking-[-0.01em]">Files Are Corrupted</div>
-                                <div class="text-[12px] text-apple-secondary group-hover:text-white/65 transition-colors">All Storage Devices · Unreadable Directories</div>
+                                <div class="symptom-sub text-[12px] text-apple-secondary transition-colors">All Storage Devices · Unreadable Directories</div>
                             </div>
                         </div>
-                        <svg class="w-4 h-4 text-apple-tertiary group-hover:text-apple-greenBright group-hover:translate-x-0.5 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        <svg class="symptom-arrow w-4 h-4 text-apple-tertiary transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                     </button>
 
-                    <button type="button" data-symptom="SSD Suddenly Stopped Working" class="symptom-btn text-left group flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80 hover:bg-apple-ink hover:text-white transition-all duration-200">
+                    <button type="button" data-symptom="SSD Suddenly Stopped Working" data-device="SSD" class="symptom-btn text-left flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80">
                         <div class="flex items-center gap-4">
-                            <span class="w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm group-hover:bg-white/10 group-hover:text-apple-greenBright transition-colors shrink-0">07</span>
+                            <span class="symptom-badge w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm transition-colors shrink-0">07</span>
                             <div>
                                 <div class="text-[15px] font-semibold tracking-[-0.01em]">SSD Suddenly Stopped Working</div>
-                                <div class="text-[12px] text-apple-secondary group-hover:text-white/65 transition-colors">SSD · Sudden Power-Off or Controller Lock</div>
+                                <div class="symptom-sub text-[12px] text-apple-secondary transition-colors">SSD · Sudden Power-Off or Controller Lock</div>
                             </div>
                         </div>
-                        <svg class="w-4 h-4 text-apple-tertiary group-hover:text-apple-greenBright group-hover:translate-x-0.5 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        <svg class="symptom-arrow w-4 h-4 text-apple-tertiary transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                     </button>
 
-                    <button type="button" data-symptom="NVMe Not Detected" class="symptom-btn text-left group flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80 hover:bg-apple-ink hover:text-white transition-all duration-200">
+                    <button type="button" data-symptom="NVMe Not Detected" data-device="NVMe" class="symptom-btn text-left flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80">
                         <div class="flex items-center gap-4">
-                            <span class="w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm group-hover:bg-white/10 group-hover:text-apple-greenBright transition-colors shrink-0">08</span>
+                            <span class="symptom-badge w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm transition-colors shrink-0">08</span>
                             <div>
                                 <div class="text-[15px] font-semibold tracking-[-0.01em]">NVMe Not Detected</div>
-                                <div class="text-[12px] text-apple-secondary group-hover:text-white/65 transition-colors">NVMe / M.2 PCIe · Missing Boot Drive</div>
+                                <div class="symptom-sub text-[12px] text-apple-secondary transition-colors">NVMe / M.2 PCIe · Missing Boot Drive</div>
                             </div>
                         </div>
-                        <svg class="w-4 h-4 text-apple-tertiary group-hover:text-apple-greenBright group-hover:translate-x-0.5 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        <svg class="symptom-arrow w-4 h-4 text-apple-tertiary transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                     </button>
 
-                    <button type="button" data-symptom="Pen Drive Showing Incorrect Capacity" class="symptom-btn text-left group flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80 hover:bg-apple-ink hover:text-white transition-all duration-200">
+                    <button type="button" data-symptom="Pen Drive Showing Incorrect Capacity" data-device="Pen Drive" class="symptom-btn text-left flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80">
                         <div class="flex items-center gap-4">
-                            <span class="w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm group-hover:bg-white/10 group-hover:text-apple-greenBright transition-colors shrink-0">09</span>
+                            <span class="symptom-badge w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm transition-colors shrink-0">09</span>
                             <div>
                                 <div class="text-[15px] font-semibold tracking-[-0.01em]">Pen Drive Showing Incorrect Capacity</div>
-                                <div class="text-[12px] text-apple-secondary group-hover:text-white/65 transition-colors">Pen Drive · 0 MB / Flash Controller Error</div>
+                                <div class="symptom-sub text-[12px] text-apple-secondary transition-colors">Pen Drive · 0 MB / Flash Controller Error</div>
                             </div>
                         </div>
-                        <svg class="w-4 h-4 text-apple-tertiary group-hover:text-apple-greenBright group-hover:translate-x-0.5 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        <svg class="symptom-arrow w-4 h-4 text-apple-tertiary transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                     </button>
 
-                    <button type="button" data-symptom="External Drive Disconnecting" class="symptom-btn text-left group flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80 hover:bg-apple-ink hover:text-white transition-all duration-200">
+                    <button type="button" data-symptom="External Drive Disconnecting" data-device="External Drive" class="symptom-btn text-left flex items-center justify-between gap-4 px-5 py-4 rounded-2xl bg-apple-gray/80">
                         <div class="flex items-center gap-4">
-                            <span class="w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm group-hover:bg-white/10 group-hover:text-apple-greenBright transition-colors shrink-0">10</span>
+                            <span class="symptom-badge w-9 h-9 rounded-xl bg-white text-apple-green font-mono text-xs font-bold flex items-center justify-center shadow-apple-sm transition-colors shrink-0">10</span>
                             <div>
                                 <div class="text-[15px] font-semibold tracking-[-0.01em]">External Drive Disconnecting</div>
-                                <div class="text-[12px] text-apple-secondary group-hover:text-white/65 transition-colors">External Drive · Intermittent USB / Enclosure Drop</div>
+                                <div class="symptom-sub text-[12px] text-apple-secondary transition-colors">External Drive · Intermittent USB / Enclosure Drop</div>
                             </div>
                         </div>
-                        <svg class="w-4 h-4 text-apple-tertiary group-hover:text-apple-greenBright group-hover:translate-x-0.5 transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                        <svg class="symptom-arrow w-4 h-4 text-apple-tertiary transition-all shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
                     </button>
                 </div>
             </div>
         </section>
 
         <!-- 5. STRUCTURED RECOVERY WORKFLOW (EXACT 7 STEPS: 06 PAYMENT, 07 SECURE HANDOVER) -->
-        <section id="process" class="py-16 lg:py-24 bg-apple-gray border-t border-apple-line">
+        <section id="process" class="scroll-mt-16 lg:scroll-mt-20 py-16 lg:py-24 bg-apple-gray border-t border-apple-line">
             <div class="max-w-[1140px] mx-auto px-5 sm:px-6">
                 <div class="text-center max-w-2xl mx-auto mb-14 reveal">
                     <p class="text-[13px] font-semibold text-apple-green tracking-[-0.01em] mb-2">Seven Clear Stages</p>
@@ -1226,10 +1322,10 @@
                 </div>
 
                 <!-- DESKTOP CONNECTED 2-ROW FLOWING CHAIN (Sequential Chain-Reaction Dots + Illuminated Nodes) -->
-                <div class="hidden lg:block space-y-8 reveal" id="desktopWorkflowChain">
+                <div class="hidden lg:block reveal" id="desktopWorkflowChain">
                     <!-- Row 1: 01 → 02 → 03 → 04 -->
                     <div class="relative grid grid-cols-4 gap-5">
-                        <div class="absolute top-11 left-12 right-12 h-[2px] workflow-line-h z-0">
+                        <div class="absolute top-[44px] left-12 right-12 h-[2px] workflow-line-h z-0">
                             <span class="chain-dot-h"></span>
                             <span class="chain-dot-h" style="animation-delay: 2.1s;"></span>
                         </div>
@@ -1272,15 +1368,15 @@
                     </div>
 
                     <!-- Center Vertical Bridge Connecting Row 1 → Row 2 -->
-                    <div class="flex justify-center -my-4" aria-hidden="true">
-                        <div class="relative w-[2px] h-8 workflow-line-v">
+                    <div class="flex justify-center py-1" aria-hidden="true">
+                        <div class="relative w-[2px] h-10 workflow-line-v">
                             <span class="chain-dot-v" style="animation-duration: 2.4s;"></span>
                         </div>
                     </div>
 
                     <!-- Row 2: 05 → 06 (Payment) → 07 (Secure Handover) -->
                     <div class="relative grid grid-cols-3 gap-5 max-w-[860px] mx-auto">
-                        <div class="absolute top-11 left-12 right-12 h-[2px] workflow-line-h z-0">
+                        <div class="absolute top-[44px] left-12 right-12 h-[2px] workflow-line-h z-0">
                             <span class="chain-dot-h" style="animation-delay: 1.1s;"></span>
                             <span class="chain-dot-h" style="animation-delay: 3.2s;"></span>
                         </div>
@@ -1306,7 +1402,10 @@
                         <div data-step="7" class="workflow-node relative z-10 apple-pro-surface border border-white/10 rounded-[24px] p-6 shadow-apple-hover text-white">
                             <div class="flex items-center justify-between mb-5">
                                 <span class="step-badge w-10 h-10 rounded-full bg-apple-greenBright text-apple-ink font-mono text-xs font-bold flex items-center justify-center">07</span>
-                                <span class="step-pulse-dot inline-flex items-center gap-1.5 text-[11px] font-semibold text-apple-greenBright tracking-wide">Final Step</span>
+                                <div class="inline-flex items-center gap-2">
+                                    <span class="text-[11px] font-semibold text-apple-greenBright tracking-wide">Final Step</span>
+                                    <span class="step-pulse-dot w-2.5 h-2.5 rounded-full bg-apple-greenBright"></span>
+                                </div>
                             </div>
                             <h3 class="text-[17px] font-bold tracking-[-0.015em] text-white mb-1.5">Secure Handover</h3>
                             <p class="text-[13px] text-white/70 leading-relaxed">Recovered files are returned via the agreed handover medium.</p>
@@ -1367,7 +1466,7 @@
         </section>
 
         <!-- 6. TECHNICAL CREDIBILITY & ABOUT (#about) — APPLE "PRO" HARDWARE SHOWCASE -->
-        <section id="about" class="py-16 lg:py-24 bg-white border-t border-apple-line">
+        <section id="about" class="scroll-mt-16 lg:scroll-mt-20 py-16 lg:py-24 bg-white border-t border-apple-line">
             <div class="max-w-[1140px] mx-auto px-5 sm:px-6">
                 <div class="relative overflow-hidden rounded-[32px] apple-pro-surface text-white p-7 sm:p-10 lg:p-14 shadow-safari-window reveal">
                     <!-- Subtle Rotating Precision Ring Inside Dark Pro Panel -->
@@ -1434,7 +1533,7 @@
         </section>
 
         <!-- 7. WHY FORTIS.DATA — "BUILT AROUND CAREFUL RECOVERY." -->
-        <section id="why-us" class="py-16 lg:py-24 bg-apple-gray border-t border-apple-line">
+        <section id="why-us" class="scroll-mt-16 lg:scroll-mt-20 py-16 lg:py-24 bg-apple-gray border-t border-apple-line">
             <div class="max-w-[1140px] mx-auto px-5 sm:px-6">
                 <div class="max-w-2xl mb-12 reveal">
                     <p class="text-[13px] font-semibold text-apple-green tracking-[-0.01em] mb-2">Why Fortis.data</p>
@@ -1549,7 +1648,7 @@
         </section>
 
         <!-- 9. APPLE SUPPORT-STYLE FAQs (EXACT HEADING "FAQs", 10 HONEST QUESTIONS) -->
-        <section id="faq" class="py-16 lg:py-24 bg-apple-gray border-t border-apple-line">
+        <section id="faq" class="scroll-mt-16 lg:scroll-mt-20 py-16 lg:py-24 bg-apple-gray border-t border-apple-line">
             <div class="max-w-[820px] mx-auto px-5 sm:px-6">
                 <div class="text-center mb-12 reveal">
                     <p class="text-[13px] font-semibold text-apple-green tracking-[-0.01em] mb-2">Answers &amp; Clarity</p>
@@ -1663,7 +1762,7 @@
         </section>
 
         <!-- 10. CONTACT US (TOP) + RECOVERY ASSESSMENT FORM (BELOW) -->
-        <section id="assessment" class="py-16 lg:py-24 bg-white border-t border-apple-line">
+        <section id="assessment" class="scroll-mt-16 lg:scroll-mt-20 py-16 lg:py-24 bg-white border-t border-apple-line">
             <div class="max-w-[740px] mx-auto px-5 sm:px-6 reveal">
                 <div class="text-center mb-10">
                     <p class="text-[13px] font-semibold text-apple-green tracking-[-0.01em] mb-2">Start Your Recovery</p>
@@ -1682,7 +1781,7 @@
                             <div class="text-[20px] font-bold tracking-[-0.03em]">
                                 <span class="text-apple-ink">Fortis</span><span class="text-apple-red">.</span><span class="text-apple-green">data</span>
                             </div>
-                            <p class="text-[13px] text-apple-secondary mt-0.5">Contact Us directly or submit the recovery assessment form below.</p>
+                            <p class="text-[13px] text-apple-secondary mt-0.5">Contact Us directly or submit your recovery enquiry below.</p>
                         </div>
                         <span class="inline-flex items-center gap-1.5 self-start sm:self-center px-3 py-1 rounded-full bg-white text-[12px] font-semibold text-apple-green shadow-apple-sm">
                             <span class="w-1.5 h-1.5 rounded-full bg-apple-greenBright"></span>
@@ -1720,9 +1819,9 @@
                         <div class="w-12 h-12 rounded-full bg-apple-green text-white flex items-center justify-center mx-auto mb-4">
                             <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"></path></svg>
                         </div>
-                        <h3 class="text-[20px] font-bold text-apple-ink mb-2">Assessment Request Received</h3>
+                        <h3 class="text-[20px] font-bold text-apple-ink mb-2">Enquiry Received</h3>
                         <p class="text-[14px] text-apple-secondary max-w-md mx-auto">
-                            Thank you for contacting Fortis.data. Our team will review your details and respond with the appropriate next step.
+                            Thank you for contacting Fortis.data. Our recovery helpdesk will review your details and respond with the appropriate next step.
                         </p>
                         <button id="resetFormBtn" type="button" class="mt-5 inline-flex items-center px-5 py-2.5 rounded-full bg-white text-xs font-semibold text-apple-ink shadow-apple-sm hover:bg-apple-gray transition-colors">
                             Submit Another Enquiry
@@ -1741,7 +1840,7 @@
                     <form id="assessmentForm" action="https://api.web3forms.com/submit" method="POST" novalidate class="space-y-5">
                         <!-- Web3Forms Integration -->
                         <input type="hidden" name="access_key" value="1c368e9f-c853-49d6-b478-36e971099caf">
-                        <input type="hidden" name="subject" value="New Recovery Assessment Request - Fortis.data">
+                        <input type="hidden" name="subject" value="New Recovery HelpDesk Enquiry - Fortis.data">
                         <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
 
                         <div class="grid sm:grid-cols-2 gap-4">
@@ -1763,13 +1862,13 @@
                             <div>
                                 <label for="device_type" class="block text-[12px] font-semibold text-apple-ink mb-1.5">Device Type <span class="text-apple-red">*</span></label>
                                 <div class="relative">
-                                    <select required id="device_type" name="device_type" class="w-full h-12 px-4 pr-10 rounded-xl bg-apple-gray/80 border border-transparent text-[15px] text-apple-ink focus:bg-white focus:border-apple-green transition-all appearance-none cursor-pointer">
+                                    <select required id="device_type" name="device_type" class="w-full h-12 px-4 pr-10 rounded-xl bg-apple-gray/80 border border-transparent text-[15px] text-apple-tertiary focus:bg-white focus:border-apple-green transition-all appearance-none cursor-pointer">
                                         <option value="" disabled selected>Select storage device</option>
-                                        <option value="HDD">HDD</option>
-                                        <option value="SSD">SSD</option>
-                                        <option value="NVMe">NVMe</option>
-                                        <option value="Pen Drive">Pen Drive</option>
-                                        <option value="External Drive">External Drive</option>
+                                        <option value="HDD" class="text-apple-ink">HDD</option>
+                                        <option value="SSD" class="text-apple-ink">SSD</option>
+                                        <option value="NVMe" class="text-apple-ink">NVMe</option>
+                                        <option value="Pen Drive" class="text-apple-ink">Pen Drive</option>
+                                        <option value="External Drive" class="text-apple-ink">External Drive</option>
                                     </select>
                                     <svg class="w-4 h-4 text-apple-secondary absolute right-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
                                 </div>
@@ -1789,7 +1888,7 @@
                         </div>
 
                         <button id="submitBtn" type="submit" class="w-full h-[52px] inline-flex items-center justify-center gap-2 rounded-full bg-apple-green text-white font-semibold text-[15px] hover:bg-[#1E7533] hover:-translate-y-0.5 shadow-pill disabled:opacity-60 disabled:cursor-not-allowed disabled:transform-none transition-all">
-                            <span id="submitBtnText">Request Recovery Assessment</span>
+                            <span id="submitBtnText">Submit</span>
                             <svg id="submitSpinner" class="hidden w-4 h-4 animate-spin" fill="none" viewBox="0 0 24 24">
                                 <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
                                 <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"></path>
@@ -1807,6 +1906,7 @@
          ========================================================= -->
     <footer class="bg-apple-gray border-t border-apple-line pt-14 pb-28 lg:pb-10 text-apple-secondary">
         <div class="max-w-[1140px] mx-auto px-5 sm:px-6">
+            <h2 class="sr-only">Fortis.data Footer Navigation</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12">
 
                 <!-- Brand -->
@@ -1825,7 +1925,7 @@
 
                 <!-- Services -->
                 <div class="lg:col-span-3">
-                    <h4 class="text-[12px] font-semibold text-apple-ink mb-3.5">Services</h4>
+                    <h3 class="text-[12px] font-semibold text-apple-ink mb-3.5">Services</h3>
                     <ul class="space-y-2.5 text-[13px]">
                         <li><a href="#services" class="hover:text-apple-ink transition-colors">HDD Recovery</a></li>
                         <li><a href="#services" class="hover:text-apple-ink transition-colors">SSD Recovery</a></li>
@@ -1837,7 +1937,7 @@
 
                 <!-- Company -->
                 <div class="lg:col-span-2">
-                    <h4 class="text-[12px] font-semibold text-apple-ink mb-3.5">Company</h4>
+                    <h3 class="text-[12px] font-semibold text-apple-ink mb-3.5">Company</h3>
                     <ul class="space-y-2.5 text-[13px]">
                         <li><a href="#about" class="hover:text-apple-ink transition-colors">About</a></li>
                         <li><a href="#why-us" class="hover:text-apple-ink transition-colors">Why Fortis.data</a></li>
@@ -1848,9 +1948,9 @@
 
                 <!-- Support & Legal -->
                 <div class="lg:col-span-3">
-                    <h4 class="text-[12px] font-semibold text-apple-ink mb-3.5">Support &amp; Legal</h4>
+                    <h3 class="text-[12px] font-semibold text-apple-ink mb-3.5">Support &amp; Legal</h3>
                     <ul class="space-y-2.5 text-[13px]">
-                        <li><a href="#assessment" class="text-apple-green font-semibold hover:underline">Recovery Assessment &rarr;</a></li>
+                        <li><a href="#assessment" class="text-apple-green font-semibold hover:underline">Contact Recovery HelpDesk &rarr;</a></li>
                         <li><button type="button" data-modal-target="contactModal" class="hover:text-apple-ink transition-colors text-left cursor-pointer">Contact</button></li>
                         <li><button type="button" data-modal-target="privacyModal" class="hover:text-apple-ink transition-colors text-left cursor-pointer">Privacy Policy</button></li>
                         <li><button type="button" data-modal-target="termsModal" class="hover:text-apple-ink transition-colors text-left cursor-pointer">Terms &amp; Conditions</button></li>
@@ -1866,23 +1966,24 @@
     </footer>
 
     <!-- =========================================================
-         STICKY MOBILE CTA BAR (FROSTED SAFARI GLASS)
+         STICKY MOBILE CTA BAR (AUTO-HIDES WHEN FORM IS IN VIEW)
          ========================================================= -->
-    <div class="lg:hidden fixed bottom-0 inset-x-0 safari-glass border-t border-apple-line px-4 py-3 z-40">
-        <a href="#assessment" class="block w-full py-3.5 rounded-full bg-apple-green text-white text-center font-semibold text-[14px] shadow-pill active:scale-[0.99] transition-transform">
-            Get a Recovery Assessment
+    <div id="mobileStickyBar" class="lg:hidden fixed bottom-0 inset-x-0 safari-glass border-t border-apple-line px-4 py-2.5 z-40">
+        <a href="#assessment" class="block w-full py-3 rounded-full bg-apple-green text-white text-center font-semibold text-[13.5px] shadow-pill active:scale-[0.99] transition-transform">
+            Contact Recovery HelpDesk
         </a>
     </div>
 
     <!-- =========================================================
-         FLOATING WHATSAPP BUTTON (DEFAULT TEXT, CLEAN CLEARANCE)
+         FLOATING WHATSAPP BUTTON (+91 INDIA NUMBER, CLEAN CLEARANCE)
          ========================================================= -->
     <a
-        href="https://wa.me/8009262472?text=Hello%20Fortis.data%2C%20I%20need%20a%20data%20recovery%20assessment."
+        id="whatsappBtn"
+        href="https://wa.me/918009262472?text=Hello%20Fortis.data%2C%20I%20need%20help%20with%20data%20recovery."
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with Fortis.data on WhatsApp"
-        class="fixed bottom-[82px] lg:bottom-7 right-4 lg:right-7 z-40 inline-flex items-center gap-2 bg-[#25D366] text-white p-3.5 lg:px-4 lg:py-3 rounded-full shadow-[0_12px_28px_-6px_rgba(37,211,102,0.5)] hover:bg-[#1ebe5d] hover:-translate-y-0.5 transition-all"
+        class="fixed bottom-[74px] lg:bottom-7 right-4 lg:right-7 z-40 inline-flex items-center gap-2 bg-[#25D366] text-white p-3 lg:px-4 lg:py-3 rounded-full ring-2 ring-white/90 shadow-[0_12px_28px_-6px_rgba(37,211,102,0.5)] hover:bg-[#1ebe5d] hover:-translate-y-0.5"
     >
         <svg class="w-6 h-6 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.48 2 2 6.48 2 12C2 13.9 2.53 15.68 3.44 17.18L2 22L6.96 20.66C8.42 21.52 10.15 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20.08C10.37 20.08 8.85 19.64 7.55 18.9L7.26 18.73L4 19.63L4.92 16.51L4.72 16.2C3.9 14.93 3.42 13.51 3.42 12C3.42 7.27 7.27 3.42 12 3.42C16.73 3.42 20.58 7.27 20.58 12C20.58 16.73 16.73 20.08 12 20.08ZM16.3 14.28C16.07 14.16 14.92 13.6 14.7 13.52C14.48 13.44 14.33 13.4 14.18 13.63C14.03 13.86 13.6 14.37 13.48 14.52C13.35 14.67 13.23 14.69 13 14.57C12.77 14.45 11.96 14.19 11.02 13.35C10.28 12.69 9.78 11.87 9.63 11.63C9.48 11.4 9.61 11.27 9.73 11.16C9.83 11.06 9.96 10.88 10.08 10.75C10.2 10.61 10.24 10.51 10.32 10.36C10.4 10.2 10.36 10.07 10.3 9.95C10.24 9.83 9.74 8.6 9.53 8.11C9.33 7.63 9.13 7.7 8.98 7.7C8.84 7.7 8.69 7.7 8.54 7.7C8.39 7.7 8.15 7.76 7.94 7.99C7.73 8.22 7.15 8.76 7.15 9.86C7.15 10.96 7.97 12.02 8.08 12.17C8.2 12.32 9.65 14.56 11.88 15.53C12.41 15.76 12.83 15.9 13.15 16C13.69 16.17 14.18 16.14 14.57 16.08C15 16.01 15.92 15.53 16.11 14.99C16.3 14.45 16.3 13.99 16.24 13.89C16.17 13.79 16.02 13.73 15.8 13.62L16.3 14.28Z"/></svg>
         <span class="hidden lg:inline text-[13px] font-semibold pr-1">WhatsApp</span>
@@ -1903,7 +2004,7 @@
         </div>
         <div class="p-6 space-y-3.5">
             <p class="text-[14px] text-apple-secondary leading-relaxed">
-                Contact Fortis.data directly, or request a recovery assessment through our intake form.
+                Contact Fortis.data directly, or send an enquiry through our Recovery HelpDesk form.
             </p>
             <a href="mailto:care@fortisdata.com" class="flex items-center gap-3.5 p-4 rounded-2xl bg-apple-gray hover:bg-apple-grayDeep/70 transition-colors group">
                 <span class="w-10 h-10 rounded-xl bg-white text-apple-green flex items-center justify-center shadow-apple-sm">
@@ -1924,7 +2025,7 @@
                 </div>
             </a>
             <button type="button" id="modalGoToAssessment" class="w-full py-3.5 rounded-full bg-apple-green text-white font-semibold text-[14px] hover:bg-[#1E7533] transition-colors">
-                Go to Recovery Assessment
+                Contact Recovery HelpDesk
             </button>
         </div>
     </dialog>
@@ -2036,23 +2137,18 @@
                         revealObserver.observe(el);
                     }
                 });
-
-                // Failsafe: ensure above-the-fold hero is always visible even on fast loads
-                setTimeout(() => {
-                    revealEls.forEach((el) => {
-                        const rect = el.getBoundingClientRect();
-                        if (rect.top < window.innerHeight) {
-                            el.classList.add('is-visible');
-                        }
-                    });
-                }, 400);
             } else {
                 revealEls.forEach((el) => el.classList.add('is-visible'));
             }
 
-            /* 2. Subtle Header Shadow + Kinetic Top Scroll Progress Bar */
+            /* 2. Subtle Header Shadow + Kinetic Top Scroll Progress Bar + Active Nav Scroll-Spy */
             const header = document.getElementById('navbar');
             const scrollProgress = document.getElementById('scrollProgress');
+            const navLinks = document.querySelectorAll('.nav-link[data-nav-target]');
+            const trackedSections = ['services', 'process', 'why-us', 'faq']
+                .map((id) => document.getElementById(id))
+                .filter(Boolean);
+
             function updateScrollIndicators() {
                 const y = window.scrollY;
                 if (y > 14) {
@@ -2065,14 +2161,25 @@
                     const ratio = maxScroll > 0 ? Math.min(Math.max(y / maxScroll, 0), 1) : 0;
                     scrollProgress.style.transform = `scaleX(${ratio})`;
                 }
+
+                // Active section highlight in desktop navbar
+                let currentId = '';
+                const marker = y + 140;
+                trackedSections.forEach((sec) => {
+                    if (marker >= sec.offsetTop && marker < sec.offsetTop + sec.offsetHeight) {
+                        currentId = sec.id;
+                    }
+                });
+                navLinks.forEach((link) => {
+                    link.classList.toggle('is-current', link.getAttribute('data-nav-target') === currentId);
+                });
             }
             window.addEventListener('scroll', updateScrollIndicators, { passive: true });
             updateScrollIndicators();
 
             /* 2b. Sequential Chain-Reaction Step Sequencer (01 -> 07, Respects Reduced Motion) */
-            const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
             const workflowNodes = document.querySelectorAll('.workflow-node[data-step]');
-            if (workflowNodes.length && !prefersReducedMotion) {
+            if (workflowNodes.length && !reduceMotion) {
                 let currentStep = 1;
                 let chainPaused = false;
 
@@ -2151,8 +2258,10 @@
             };
 
             const archKeys = ['hdd', 'ssd', 'nvme', 'usb', 'external'];
+            const archTabList = document.getElementById('archTabList');
             const archTabs = document.querySelectorAll('.arch-tab');
             const archSvgs = document.querySelectorAll('.arch-svg');
+            const archStage1Card = document.getElementById('archStage1Card');
             const archMediaTag = document.getElementById('archMediaTag');
             const archMediaTitle = document.getElementById('archMediaTitle');
             const archMediaDesc = document.getElementById('archMediaDesc');
@@ -2164,26 +2273,43 @@
                 let archIndex = 0;
                 let archUserInteracted = false;
 
-                function selectArch(key) {
+                function selectArch(key, animateSwap) {
                     const cfg = archConfig[key];
                     if (!cfg) return;
 
                     archTabs.forEach((tab) => {
                         const isMatch = tab.getAttribute('data-arch') === key;
                         tab.classList.toggle('is-selected', isMatch);
+                        tab.classList.toggle('bg-apple-ink', isMatch);
+                        tab.classList.toggle('text-white', isMatch);
+                        tab.classList.toggle('text-apple-secondary', !isMatch);
+                        tab.classList.toggle('hover:text-apple-ink', !isMatch);
+                        tab.classList.toggle('hover:bg-white/70', !isMatch);
                         tab.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+                        tab.setAttribute('tabindex', isMatch ? '0' : '-1');
                     });
 
-                    archSvgs.forEach((svg) => {
-                        svg.classList.toggle('hidden', svg.id !== cfg.svgId);
-                    });
+                    const applyContent = () => {
+                        archSvgs.forEach((svg) => {
+                            svg.classList.toggle('hidden', svg.id !== cfg.svgId);
+                        });
+                        if (archMediaTag) archMediaTag.textContent = cfg.tag;
+                        if (archMediaTitle) archMediaTitle.textContent = cfg.title;
+                        if (archMediaDesc) archMediaDesc.textContent = cfg.desc;
+                        if (archStep1) archStep1.textContent = cfg.step1;
+                        if (archStep2) archStep2.textContent = cfg.step2;
+                        if (archStep3) archStep3.textContent = cfg.step3;
+                    };
 
-                    if (archMediaTag) archMediaTag.textContent = cfg.tag;
-                    if (archMediaTitle) archMediaTitle.textContent = cfg.title;
-                    if (archMediaDesc) archMediaDesc.textContent = cfg.desc;
-                    if (archStep1) archStep1.textContent = cfg.step1;
-                    if (archStep2) archStep2.textContent = cfg.step2;
-                    if (archStep3) archStep3.textContent = cfg.step3;
+                    if (animateSwap && archStage1Card && !reduceMotion) {
+                        archStage1Card.classList.add('is-swapping');
+                        setTimeout(() => {
+                            applyContent();
+                            archStage1Card.classList.remove('is-swapping');
+                        }, 130);
+                    } else {
+                        applyContent();
+                    }
                 }
 
                 archTabs.forEach((tab) => {
@@ -2191,65 +2317,111 @@
                         archUserInteracted = true;
                         const key = tab.getAttribute('data-arch');
                         archIndex = archKeys.indexOf(key);
-                        selectArch(key);
+                        selectArch(key, true);
                     });
                 });
 
-                if (!prefersReducedMotion) {
+                if (archTabList) {
+                    archTabList.addEventListener('keydown', (e) => {
+                        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+                        e.preventDefault();
+                        archUserInteracted = true;
+                        archIndex = e.key === 'ArrowRight'
+                            ? (archIndex + 1) % archKeys.length
+                            : (archIndex - 1 + archKeys.length) % archKeys.length;
+                        const nextKey = archKeys[archIndex];
+                        selectArch(nextKey, true);
+                        const activeBtn = archTabList.querySelector(`[data-arch="${nextKey}"]`);
+                        if (activeBtn) activeBtn.focus();
+                    });
+                }
+
+                if (!reduceMotion) {
                     setInterval(() => {
                         if (archUserInteracted) return;
                         archIndex = (archIndex + 1) % archKeys.length;
-                        selectArch(archKeys[archIndex]);
+                        selectArch(archKeys[archIndex], true);
                     }, 4200);
                 }
             }
 
-            /* 3. Right-Side Mobile Sheet Navigation (Outside Tap, Link, ESC, X) */
+            /* 3. Right-Side Mobile Drawer (Outside Tap, Link Click, ESC, Body Scroll Lock) */
             const mobileMenuBtn = document.getElementById('mobileMenuBtn');
             const closeMobileMenuBtn = document.getElementById('closeMobileMenuBtn');
             const mobileNavPanel = document.getElementById('mobileNavPanel');
             const mobileNavOverlay = document.getElementById('mobileNavOverlay');
 
             function openMobileMenu() {
+                if (!mobileNavPanel || !mobileNavOverlay) return;
                 mobileNavPanel.classList.add('is-open');
                 mobileNavOverlay.classList.add('is-open');
-                mobileMenuBtn.setAttribute('aria-expanded', 'true');
                 document.body.style.overflow = 'hidden';
-                closeMobileMenuBtn.focus();
+                if (mobileMenuBtn) mobileMenuBtn.setAttribute('aria-expanded', 'true');
+                if (closeMobileMenuBtn) closeMobileMenuBtn.focus();
             }
 
             function closeMobileMenu() {
+                if (!mobileNavPanel || !mobileNavOverlay) return;
                 mobileNavPanel.classList.remove('is-open');
                 mobileNavOverlay.classList.remove('is-open');
-                mobileMenuBtn.setAttribute('aria-expanded', 'false');
                 document.body.style.overflow = '';
+                if (mobileMenuBtn) mobileMenuBtn.setAttribute('aria-expanded', 'false');
             }
 
-            mobileMenuBtn.addEventListener('click', openMobileMenu);
-            closeMobileMenuBtn.addEventListener('click', closeMobileMenu);
-            mobileNavOverlay.addEventListener('click', closeMobileMenu);
+            if (mobileMenuBtn) mobileMenuBtn.addEventListener('click', openMobileMenu);
+            if (closeMobileMenuBtn) closeMobileMenuBtn.addEventListener('click', closeMobileMenu);
+            if (mobileNavOverlay) mobileNavOverlay.addEventListener('click', closeMobileMenu);
 
             document.querySelectorAll('.mobile-link').forEach((link) => {
                 link.addEventListener('click', closeMobileMenu);
             });
 
             document.addEventListener('keydown', (e) => {
-                if (e.key === 'Escape' && mobileNavPanel.classList.contains('is-open')) {
+                if (e.key === 'Escape' && mobileNavPanel && mobileNavPanel.classList.contains('is-open')) {
                     closeMobileMenu();
-                    mobileMenuBtn.focus();
+                    if (mobileMenuBtn) mobileMenuBtn.focus();
                 }
             });
 
-            /* 4. Interactive Device & Symptom Pre-Fill Helpers */
+            /* 4. Interactive Device & Symptom Pre-Fill Helpers + Select Placeholder Contrast */
             const deviceSelect = document.getElementById('device_type');
             const descriptionField = document.getElementById('description');
             const assessmentSection = document.getElementById('assessment');
+            const mobileStickyBar = document.getElementById('mobileStickyBar');
+            const whatsappBtn = document.getElementById('whatsappBtn');
+
+            function syncDeviceSelectColor() {
+                if (!deviceSelect) return;
+                const hasVal = Boolean(deviceSelect.value);
+                deviceSelect.classList.toggle('text-apple-ink', hasVal);
+                deviceSelect.classList.toggle('text-apple-tertiary', !hasVal);
+            }
+
+            if (deviceSelect) {
+                deviceSelect.addEventListener('change', syncDeviceSelectColor);
+                syncDeviceSelectColor();
+            }
+
+            // Auto-hide mobile sticky CTA when user is already viewing the HelpDesk form
+            if (assessmentSection && mobileStickyBar && 'IntersectionObserver' in window) {
+                const dockObserver = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        const inFormView = entry.isIntersecting;
+                        mobileStickyBar.classList.toggle('is-hidden-dock', inFormView);
+                        if (whatsappBtn) {
+                            whatsappBtn.classList.toggle('is-dock-hidden', inFormView);
+                        }
+                    });
+                }, { threshold: 0.15 });
+                dockObserver.observe(assessmentSection);
+            }
 
             document.querySelectorAll('.device-trigger').forEach((btn) => {
                 btn.addEventListener('click', () => {
                     const selectedDevice = btn.getAttribute('data-device-select');
                     if (selectedDevice && deviceSelect) {
                         deviceSelect.value = selectedDevice;
+                        syncDeviceSelectColor();
                         deviceSelect.classList.remove('field-highlight');
                         void deviceSelect.offsetWidth;
                         deviceSelect.classList.add('field-highlight');
@@ -2260,6 +2432,16 @@
             document.querySelectorAll('.symptom-btn').forEach((btn) => {
                 btn.addEventListener('click', () => {
                     const symptom = btn.getAttribute('data-symptom');
+                    const mappedDevice = btn.getAttribute('data-device');
+
+                    if (mappedDevice && deviceSelect) {
+                        deviceSelect.value = mappedDevice;
+                        syncDeviceSelectColor();
+                        deviceSelect.classList.remove('field-highlight');
+                        void deviceSelect.offsetWidth;
+                        deviceSelect.classList.add('field-highlight');
+                    }
+
                     if (assessmentSection) {
                         assessmentSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
                     }
@@ -2269,7 +2451,7 @@
                             descriptionField.value = prefix + descriptionField.value;
                         }
                         setTimeout(() => {
-                            descriptionField.focus();
+                            descriptionField.focus({ preventScroll: true });
                             descriptionField.classList.remove('field-highlight');
                             void descriptionField.offsetWidth;
                             descriptionField.classList.add('field-highlight');
@@ -2294,6 +2476,7 @@
 
             /* 6. Accessible Native Dialog Modals (Contact, Privacy, Terms) */
             let lastFocusedTrigger = null;
+            let skipReturnFocus = false;
 
             function setupModal(modalId) {
                 const modal = document.getElementById(modalId);
@@ -2306,6 +2489,7 @@
                     trigger.addEventListener('click', (e) => {
                         e.preventDefault();
                         lastFocusedTrigger = trigger;
+                        skipReturnFocus = false;
                         modal.showModal();
                         document.body.style.overflow = 'hidden';
                     });
@@ -2329,10 +2513,11 @@
 
                 modal.addEventListener('close', () => {
                     document.body.style.overflow = '';
-                    if (lastFocusedTrigger) {
+                    if (lastFocusedTrigger && !skipReturnFocus) {
                         lastFocusedTrigger.focus();
-                        lastFocusedTrigger = null;
                     }
+                    lastFocusedTrigger = null;
+                    skipReturnFocus = false;
                 });
             }
 
@@ -2343,8 +2528,15 @@
             const modalGoToAssessment = document.getElementById('modalGoToAssessment');
             if (modalGoToAssessment) {
                 modalGoToAssessment.addEventListener('click', () => {
+                    skipReturnFocus = true;
                     document.getElementById('contactModal').close();
-                    assessmentSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    if (assessmentSection) {
+                        assessmentSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    }
+                    const nameInput = document.getElementById('name');
+                    if (nameInput) {
+                        setTimeout(() => nameInput.focus({ preventScroll: true }), 450);
+                    }
                 });
             }
 
@@ -2402,7 +2594,7 @@
                 }
 
                 submitBtn.disabled = true;
-                submitBtnText.textContent = 'Submitting Request...';
+                submitBtnText.textContent = 'Submitting...';
                 submitSpinner.classList.remove('hidden');
 
                 try {
@@ -2416,6 +2608,7 @@
 
                     if (response.ok && result.success) {
                         form.reset();
+                        syncDeviceSelectColor();
                         form.classList.add('hidden');
                         successBox.classList.remove('hidden');
                         successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
@@ -2426,7 +2619,7 @@
                     showFormError('There was a problem submitting your enquiry. Please try again or contact care@fortisdata.com / 8009262472.');
                 } finally {
                     submitBtn.disabled = false;
-                    submitBtnText.textContent = 'Request Recovery Assessment';
+                    submitBtnText.textContent = 'Submit';
                     submitSpinner.classList.add('hidden');
                 }
             });
@@ -2435,6 +2628,7 @@
                 resetFormBtn.addEventListener('click', () => {
                     successBox.classList.add('hidden');
                     form.classList.remove('hidden');
+                    syncDeviceSelectColor();
                 });
             }
         })();
